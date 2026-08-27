@@ -20,35 +20,19 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [Disclaimer](#disclaimer)
 
 ## SaaS/Hosted Platforms
-- **[Microsoft Entra ID Governance](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id-governance)**  
-  Native identity governance capabilities (access reviews, entitlement management, lifecycle workflows) for organizations standardized on Microsoft Entra ID.
 
-- **[SailPoint](https://www.sailpoint.com/)**  
-  Market-leading Identity Security / IGA platform with deep entitlement modeling, AI-driven risk scoring, access certifications, and broad connector coverage.
-
-- **[Saviynt](https://saviynt.com/)**  
-  Cloud-native identity governance platform strong in application governance (including SAP/Oracle/Salesforce), converged IGA + PAM capabilities, and compliance reporting.
-
-- **[Omada](https://www.omadaidentity.com/)**  
-  Identity governance and administration platform focused on access lifecycle, certifications, and policy-driven control for hybrid environments.
-
-- **[ConductorOne](https://www.conductorone.com/)**  
-  Modern identity governance platform oriented toward cloud and SaaS access, automation, and developer-friendly workflows.
-
-- **[Veza](https://www.veza.com/)**  
-  Authorization and identity security platform that maps who can take what action on which data — strong visibility into effective permissions across systems.
-
-- **[Pathlock](https://pathlock.com/)**  
-  Application access governance and controls platform, particularly strong around ERP and business-application SoD and compliance.
-
-- **[StrongDM](https://www.strongdm.com/)**  
-  Infrastructure access platform with governance, auditing, and just-in-time access controls for servers, databases, and Kubernetes.
-
-- **[Okta Identity Governance](https://www.okta.com/products/identity-governance/)**  
-  Identity governance capabilities integrated with the Okta Workforce Identity Cloud — access certifications, lifecycle, and policy for Okta-centric estates.
-
-- **[One Identity](https://www.oneidentity.com/)**  
-  Identity Manager and related IGA solutions suited to hybrid Active Directory–heavy and complex enterprise environments.
+| Product | Focus / Description | Starting Pricing | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Microsoft Entra ID Governance](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id-governance)** | Native identity governance capabilities (access reviews, entitlement management, lifecycle workflows) for Microsoft Entra environments. | $7.00/user/month (requires base Entra ID P1/P2 license; guest access billed per active governance user/month) | 30-day free trial (up to 100 licenses within an active Entra tenant) |
+| **[SailPoint Identity Security Cloud](https://www.sailpoint.com/)** | Enterprise IGA platform featuring entitlement modeling, AI risk scoring, access certifications, and broad connector coverage. | ~$75,000/year base entry tier (~$3–$5/identity/month on annual contracts) | No free tier; 30-day free trial limited to the SailPoint Discovery tool & POC upon sales approval |
+| **[Saviynt Enterprise Identity Cloud](https://saviynt.com/)** | Cloud-native IGA platform strong in ERP governance (SAP, Oracle), converged IGA + PAM, and compliance reporting. | ~$2.00–$4.50/user/month (enterprise contracts typically starting from ~$30,000–$50,000/year) | No perpetual free tier; 14-day to 30-day proof-of-concept trial upon request via AWS Marketplace / Sales |
+| **[Omada Identity Cloud](https://www.omadaidentity.com/)** | Hybrid and cloud IGA platform focused on access lifecycle, certifications, and policy-driven control. | ~$6.00/identity/month on annual agreements (standard 12-week accelerator deployment packages) | No perpetual free tier; 30-day guided POC trial available upon enterprise consultation |
+| **[ConductorOne](https://www.conductorone.com/)** | Modern identity governance platform oriented toward SaaS access, just-in-time permissions, and developer workflows. | ~$4,300/year starting tier (~$2.50–$5.00/managed identity/month) | No perpetual free tier; 14-day free trial with full feature access and no credit card required |
+| **[Veza](https://www.veza.com/)** | Data-centric authorization and identity platform that maps effective permissions across identity providers, data systems, and cloud apps. | ~$20,000–$30,000/year base deployment tier (volume-based pricing per data system/user) | No perpetual free tier; 14-day guided proof-of-value sandbox trial upon demo request |
+| **[Pathlock](https://pathlock.com/)** | Application access governance, segregation of duties (SoD), and continuous compliance monitoring for ERPs (SAP, Oracle). | $7,500/year starting tier (SAP Security Essentials; enterprise AAG starting ~$3,000/month) | Free tier available: Pathlock SAP Cybersecurity Free Edition (limited to basic vulnerability & config scans); 30-day enterprise POC trial |
+| **[StrongDM](https://www.strongdm.com/)** | Infrastructure access platform providing zero-trust just-in-time access, governance, and audit trails for servers, DBs, and K8s. | $50.00/user/month (flat per-user rate including all core resource integrations and auditing) | 14-day free trial with unlimited resources, full platform access, and no credit card required |
+| **[Okta Identity Governance](https://www.okta.com/products/identity-governance/)** | Native governance extension for Okta Workforce Identity Cloud providing access certifications, requests, and lifecycle management. | $17.00/user/month (Essentials suite with base governance; standalone OIG add-on from $4–$6/user/month with $1,500/yr minimum) | 30-day free trial for Workforce Identity Cloud with OIG capabilities enabled upon request |
+| **[One Identity (Identity Manager)](https://www.oneidentity.com/)** | Enterprise IGA solution suited for hybrid Active Directory-heavy, complex on-premises, and cloud environments. | ~$6.00–$7.00/managed identity/month (annual enterprise contracts starting at ~$25,000/year) | No perpetual free tier; 30-day guided evaluation / virtual appliance trial upon request |
 
 ## Open-Source GitHub Projects
 - **[MidPoint](https://github.com/Evolveum/midpoint)**  
