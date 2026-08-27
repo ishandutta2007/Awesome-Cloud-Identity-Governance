@@ -64,7 +64,7 @@ Curated open-source projects providing self-hosted IGA components, authenticatio
 
 *Sorted by GitHub Star Count (Descending):*
 
-| Project | Stars | Focus & Governance Role | Primary Use Case |
+| Project | Github_Stars | Focus & Governance Role | Primary Use Case |
 | :--- | :---: | :--- | :--- |
 | **[Keycloak](https://github.com/keycloak/keycloak)** | [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers) | Open-source IAM server (OIDC/SAML, federation, user federation, fine-grained authorization, and RBAC). | Central Authentication & Identity Federation plane |
 | **[Authentik](https://github.com/go-authentik/authentik)** | [![GitHub stars](https://img.shields.io/github/stars/go-authentik/authentik?style=social&color=white)](https://github.com/go-authentik/authentik/stargazers) | Modern open-source Identity Provider focused on flexibility, multi-tenancy, custom flows, and fine-grained access policies. | Identity Provider & Flow-driven Access Control |
